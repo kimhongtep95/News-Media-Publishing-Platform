@@ -4,9 +4,9 @@
 
 1. Clone the four repositories into the same parent directory.
 2. Copy the environment templates:
-   - `searchbugs-api/.env.example` to `.env`
-   - `searchbugs-platform/.env.example` to `.env`
-3. From `searchbugs-platform`, run `docker compose up --build`.
+   - `searchbugs-bug-tracking-project-management/.env.example` to `.env`
+   - `location-agent-management-system/.env.example` to `.env`
+3. From `location-agent-management-system`, run `docker compose up --build`.
 4. Open the web app at `http://localhost:5173`.
 5. Open Swagger at `http://localhost:8000/docs`.
 
@@ -20,13 +20,12 @@
 
 ## GitHub Actions
 
-- `searchbugs-api` runs unit tests on every push and pull request
-- `searchbugs-web` runs type checks and a production build
-- `searchbugs-platform` validates the Docker Compose definition
+- `searchbugs-bug-tracking-project-management` runs unit tests on every push and pull request
+- `e-commerce-inventory-platform` runs type checks and a production build
+- `location-agent-management-system` validates the Docker Compose definition
 
 ## Scaling Path
 
 - Split notifications into a worker service if volume grows
 - Add PostgreSQL full-text indexing for search-heavy workloads
 - Introduce audit tables or event streaming for advanced activity timelines
-

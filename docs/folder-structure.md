@@ -4,7 +4,7 @@
 
 ```text
 KimHong/
-├── searchbugs-api/
+├── searchbugs-bug-tracking-project-management/
 │   ├── app/
 │   │   ├── application/
 │   │   ├── core/
@@ -14,7 +14,7 @@ KimHong/
 │   ├── alembic/
 │   ├── tests/
 │   └── .github/workflows/
-├── searchbugs-web/
+├── e-commerce-inventory-platform/
 │   ├── src/
 │   │   ├── components/
 │   │   ├── layouts/
@@ -23,16 +23,15 @@ KimHong/
 │   │   ├── store/
 │   │   └── types/
 │   └── .github/workflows/
-├── searchbugs-platform/
+├── location-agent-management-system/
 │   └── .github/workflows/
-└── searchbugs-docs/
+└── news-media-publishing-platform/
     └── docs/
 ```
 
 ## Intent
 
-- `searchbugs-api` is the service and domain execution layer
-- `searchbugs-web` is the user-facing product interface
-- `searchbugs-platform` is the runtime and deployment orchestration layer
-- `searchbugs-docs` keeps architecture and onboarding documentation separate and shareable
-
+- `searchbugs-bug-tracking-project-management` is the service and domain execution layer
+- `e-commerce-inventory-platform` is the user-facing product interface
+- `location-agent-management-system` is the runtime and deployment orchestration layer
+- `news-media-publishing-platform` keeps architecture and onboarding documentation separate and shareable
